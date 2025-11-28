@@ -1,7 +1,13 @@
 # Device Overview
 
-This device is a compact module designed for robotic integration.  
-It provides electrical control input, a pneumatic pressure port, and is fully compatible with the **Universal Robots (UR) mechanical interface**.
+This device is a compact vacuum-based gripper module designed for seamless robotic integration.
+It features electrical control inputs, a pneumatic pressure port, and is mechanically compatible with the Universal Robots (UR) interface.
+
+Unlike traditional vacuum grippers that require negative pressure, this device operates using positive pressure only.
+It is designed for UR robots, but adapters can be added to support other robot brands or custom robotic systems.
+
+
+[![Watch the video](https://img.youtube.com/vi/yjHInZuHdyk/hqdefault.jpg)](https://www.youtube.com/watch?v=yjHInZuHdyk)
 
 ---
 
